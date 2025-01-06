@@ -9,7 +9,7 @@
 
 - [💗 팀 노션](https://elegant-girl-2f0.notion.site/And04-Notion-Home-12704a26712d800d90e5fcde1ff7784e?pvs=4) 에서 📑 회의록 및 🗓️ 일정 관리 등 모든 것을 진행합니다.
 - [🎨 Figma](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=rt70KMZIlFKvKYGO-1)에서 발표 자료 및 디자인 등을 확인하실 수 잇습니다.
-- 문서 작성 후  [📚 wiki](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki)에도 업로드 합니다.
+- 문서 작성 후  [📚 wiki](https://github.com/boostcampwm-2024/refactor-and04-Nature-Album/wiki)에도 업로드 합니다.
 - 😆 ZOOM & ZEP에서 온라인 협업을 진행합니다.
 - 아래는 바로가기 링크입니다!  🖱️클릭해서 확인해보세요~!
 
