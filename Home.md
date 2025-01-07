@@ -23,6 +23,163 @@
 
 ---
 
+## 📔 기술 선정 문서
+
+- 선정된 기술 표시 ✅
+
+| 문서명 | 키워드 | 문서명 | 키워드 |
+|:--- |:--- |:--- |:--- |
+| [📔 Camera 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Camera_%EA%B8%B0%EC%88%A0_%EC%84%A0%EC%A0%95) | <ui><li>내장 카메라 (Intent)✅</li><li>CameraX</li></ui>  | [📔 이미지 로딩 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80_%EB%A1%9C%EB%94%A9_%EA%B8%B0%EC%88%A0_%EC%84%A0%EC%A0%95) | <ui><li>Coil✅</li><li>Glide</li><li>이미지 로딩 라이브러리</li><li>Kotlin 및 Compose 지원</li></ui> |
+| [📔 DI 관리 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/DI_%EA%B4%80%EB%A6%AC_%EA%B8%B0%EC%88%A0_%EC%84%A0%EC%A0%95) | <ui> <li>Hilt✅</li> <li> Koin </li><li>의존성 주입 (DI)</li><li>Service Locator</li> </ui> | [📔 Location 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/location_%EA%B8%B0%EC%88%A0%EC%84%A0%EC%A0%95) | <ui><li>Google Play Services✅</li><li>LocationManager API</li></ui>  |
+| [📔 Maps API 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Maps_API_%EA%B8%B0%EC%88%A0%EC%84%A0%EC%A0%95) | <ui><li>Naver Maps API✅</li><li>Google Maps API</li><li>Compose와 View 시스템 혼용 도전</li></ui> | [📔  Naver Maps API 적용을 위한 기술 선정 문서](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Naver_Maps_API_%EC%A0%81%EC%9A%A9%EC%9D%84_%EC%9C%84%ED%95%9C_MapFragment%EC%99%80_MapView_%EC%84%A0%ED%83%9D) | <ui><li>MapView✅</li><li>MapFragment</li><li>생명주기 관리</li><li>Compose&View 통합</li></ui> |
+
+<br>
+
+## 📑 개발 문서
+
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EA%B0%9C%EB%B0%9C_%EB%AC%B8%EC%84%9C_%ED%8A%B8%EB%9F%AC%EB%B8%94_%EC%8A%88%ED%8C%85_%ED%8F%AC%ED%95%A8">
+        📄 개발 문서들(트러블 슈팅 포함)
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EB%8F%85%EB%A6%BD%EC%A0%81_%ED%8A%B8%EB%9F%AC%EB%B8%94_%EC%8A%88%ED%8C%85_%EB%AC%B8%EC%84%9C">
+        💥 독립적 트러블 슈팅 문서들
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%ED%95%99%EC%8A%B5_%EC%A0%95%EB%A6%AC_%EC%9E%90%EB%A3%8C">
+        📚 학습 정리 자료들
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      주요 키워드 요약
+    </td>
+  </tr>
+  <tr>
+    <td>
+      • Compose 관련 구현 과정<br>
+      • 최적화 및 개선 작업<br>
+      • Map 기능<br>
+      • Room DB<br>
+      • Firebase<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ Authentication<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ Data 구조<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ 친구 기능<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ 기타 Firebase 작업<br>
+      • AI<br>
+      • 기타 작업
+    </td>
+    <td>
+      • Compose UI<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ UI 이슈<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ SVG 및 Vector 처리<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ Recomposition<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ 상태 관리<br>
+      • Firebase 및 데이터 관련<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ Room DB<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ Firebase<br>
+      • Maps API<br>
+      • 기타<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ 권한 및 리소스 관련<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ Dependency Injection (DI)<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ 비동기 처리 및 스케줄링<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;◦ 네트워크 상태 관리
+    </td>
+    <td>
+      • Compose<br>
+      • Room DB<br>
+      • Maps API<br>
+      • Firebase<br>
+      • Android<br>
+      • Coroutine
+    </td>
+  </tr>
+</table>
+
+<br>
+
+---
+
+## 🗓️ **프로젝트 일정**
+
+- 프로젝트 기간: 2024.10.28 ~ 2024.12.06
+
+<br>
+
+## 🌟 MVP 목표
+- **1차 MVP 목표**: 비회원으로 네트워크 없이 주요 기능(촬영, 도감 등록, 지도 확인)
+- **2차 MVP 목표** : 로그인 도입하여 친구 기능과 동기화 기능 추가 및 AI 기능 구현
+
+<br>
+
+## ✍️ 세부 개발 일정
+
+<table>
+  <thead>
+    <tr>
+      <th>일정</th>
+      <th>Sprint</th>
+      <th>기간</th>
+      <th>주요 내용</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="1">팀 킥오프</td>
+      <td>준비 단계</td>
+      <td align="center">2024.10.22 ~ 2024.10.25</td>
+      <td>팀 구성 및 협업 방식 논의, 초기 아이디어 브레인스토밍</td>
+    </tr>
+    <tr>
+      <td rowspan="1">프로젝트 기획 및 UI/UX 디자인 및 설계</td>
+      <td>Sprint 1</td>
+      <td align="center">2024.10.28 ~ 2024.11.01</td>
+      <td>개발 환경 세팅, 기술 조사 및 선정, UI/UX 설계, 사진 촬영, 권한</td>
+    </tr>
+    <tr>
+      <td rowspan="2">MVP 1차 개발 및 완료</td>
+      <td>Sprint 2</td>
+      <td align="center">2024.11.02 ~ 2024.11.08</td>
+      <td>도감 등록, Room DB, 권한 요청, 라벨 생성, 카메라, 1차 배포</td>
+    </tr>
+    <tr>
+      <td>Sprint 3</td>
+      <td align="center">2024.11.11 ~ 2024.11.15</td>
+      <td>UI/UX 디자인 개선, 화면 대응, 지도, 마커, 로그인, Firebase Firestore, 2차 배포</td>
+    </tr>
+    <tr>
+      <td rowspan="2">기술 조사 및 선정 & 2차 MVP 개발 완료</td>
+      <td>Sprint 4</td>
+      <td align="center">2024.11.16 ~ 2024.11.22</td>
+      <td>리사이징과 압축으로 사진 저장, DB 수정, 동기화 정책 수립, 친구 추가 로직, 클러스터링, 리컴포지션 최적화, 3차 배포</td>
+    </tr>
+    <tr>
+      <td>Sprint 5</td>
+      <td align="center">2024.11.23 ~ 2024.11.29</td>
+      <td>로그인 사용자 동기화, 친구 생물 지도 보기, 친구 기능, 친구 요청 FCM, AI 라벨링, AI 유해성 검사, 4차 배포</td>
+    </tr>
+    <tr>
+      <td rowspan="1">테스트 및 리팩토링</td>
+      <td>Sprint 6</td>
+      <td align="center">2024.11.30 ~ 2024.12.04</td>
+      <td>테스트 및 리팩토링</td>
+    </tr>
+    <tr>
+      <td rowspan="1">최종 배포 및 발표</td>
+      <td>마무리 단계</td>
+      <td align="center">2024.12.05 ~ 2024.12.06</td>
+      <td>최종 발표 및 프로젝트 결과물 배포(5차 배포)</td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
 ## 🧑‍🤝‍🧑 전국구 팀 구성
 
 | <img src="https://avatars.githubusercontent.com/u/113690378?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/87519273?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/95901395?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/113237390?v=4" width="140"> | <img src="https://avatars.githubusercontent.com/u/108558921?v=4" width="140"> |
