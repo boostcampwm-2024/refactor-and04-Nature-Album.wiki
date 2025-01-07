@@ -17,7 +17,7 @@
 
 | [💗 팀 노션](https://elegant-girl-2f0.notion.site/And04-Notion-Home-12704a26712d800d90e5fcde1ff7784e?pvs=4) | [🎨 Figma 기획서 & 디자인](https://www.figma.com/design/PwgfLClUXf4nUu5ARMPGRB/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=13218-14173&t=rt70KMZIlFKvKYGO-1) | [🗨️ FigJam 자유로운 회의](https://www.figma.com/board/G9Rw38zQsetLlhQlcvrUEy/And04-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EA%B7%B8%EC%9E%BC?node-id=0-1&t=Ac1KBWrdU4qxs7vy-1) | [📚 wiki](https://github.com/boostcampwm-2024/refactor-and04-Nature-Album/wiki) |
 |:---:|:---:|:---:|:---:|
-| [✅ 그라운드 룰](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Ground-rules) | [✅ 개발 컨벤션](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Development-convention) | [✅ Git 규칙](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Git-Usage-Rules) | [✅ 문서화 관련 안내](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EB%AC%B8%EC%84%9C%ED%99%94_%EA%B4%80%EB%A0%A8_%EC%95%88%EB%82%B4) |
+| [✅ 리팩토링 기간 그라운드 룰](https://github.com/boostcampwm-2024/refactor-and04-Nature-Album/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81_%EA%B8%B0%EA%B0%84_%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A3%B0) | [✅ 개발 컨벤션](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Development-convention) | [✅ Git 규칙](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/Git-Usage-Rules) | [✅ 문서화 관련 안내](https://github.com/boostcampwm-2024/and04-Nature-Album/wiki/%EB%AC%B8%EC%84%9C%ED%99%94_%EA%B4%80%EB%A0%A8_%EC%95%88%EB%82%B4) |
 
 <br>
 
