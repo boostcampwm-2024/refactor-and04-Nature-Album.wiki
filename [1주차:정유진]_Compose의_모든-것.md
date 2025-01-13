@@ -1,7 +1,7 @@
 # 1주차 학습 주제 
 - Compose (상태, Recomposition, Stateful&less 등)
 - UI 상태 관리 (UiState)
-- UI렌더링 관련 - Mapview dispose lifecycle 확인, navigation
+- UI렌더링
 
 ### 블로그에 작성하였습니다.
 
