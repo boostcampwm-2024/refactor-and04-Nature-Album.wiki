@@ -154,9 +154,10 @@ private fun rangeCheck(size: Int, fromIndex: Int, toIndex: Int) {
 ### 3. 적용
 
 ```kotlin
+val allLocalLabels = allLocalLabels.sortedBy { it.labelName }
 labels.forEach { firebaseLabel ->
     if (
-        !allLocalLabels.sortedBy { it.labelName }.binarySearch(target = firebaseLabel.labelName)
+        !allLocalLabels.binarySearch(target = firebaseLabel.labelName)
     ) {
         val labelId = roomRepository.getIdByName(firebaseLabel.labelName)
         if (labelId == null) {
@@ -174,7 +175,22 @@ labels.forEach { firebaseLabel ->
 ---
 
 ## 결과
+실 데이터로 측정하기엔 어려움이 있어 다음과 같이 테스트 코드로 확인 ([테스트 코드 PR 바로가기](https://github.com/boostcampwm-2024/and04-Nature-Album/pull/263))    
 
-사실 이 방법이 효과적이려면 데이터가 많아야 한다. 
+1,000개, 10,000개, 50,000개의 테스트 데이터로 속도 측정
+![image](https://github.com/user-attachments/assets/18f21961-6c7c-4992-85ab-0a7a8218f0a3)
 
-그러나 현 시점에서는 데이터 양이 많지 않아 이전과 별반 차이가 없다.
+1,000개의 경우   
+- 선형: 0.021초   
+- 이진: 0.014초   
+
+10,000개의 경우   
+- 선형: 0.671초   
+- 이진: 0.011초   
+
+50,000개의 경우   
+- 선형: 39.844초   
+- 이진: 0.107초   
+
+테스트마다 결과는 다르지만 대용량 데이터 기준 확연한 차이를 보여주었다.
+(다만 800개 미만 데이터의 경우 비슷하거나 선형 탐색이 미세하게 빠르다.)
